@@ -1,0 +1,19 @@
+.card__like {
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+  transition: opacity .2s;
+  flex: none;
+  width: 22px;
+  height: 19px;
+  border: 0;
+  background-image: url(../../../images/heart.svg);
+}
+
+.card__like:hover {
+  opacity: .5;
+}
+
+.card__like[aria-pressed="true"] {
+  background-image: url(../../../images/liked.svg);
+}

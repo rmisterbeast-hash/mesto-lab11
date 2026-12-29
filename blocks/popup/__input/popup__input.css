@@ -1,0 +1,13 @@
+.popup__input {
+  padding: 0 0 9px;
+  border: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, .2);
+  font-size: 14px;
+  line-height: 17px;
+  min-width: 0;
+}
+
+.popup__input:focus {
+  outline: none;
+  border-bottom-color: #000;
+}

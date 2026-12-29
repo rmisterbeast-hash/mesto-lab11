@@ -1,0 +1,16 @@
+.profile__about {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 18px;
+  line-height: 22px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 699px) {
+  .profile__about {
+    font-size: 14px;
+    line-height: 17px;
+  }
+}

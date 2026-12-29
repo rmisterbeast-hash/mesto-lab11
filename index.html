@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Место — фотогалерея</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body class="page">
+  <header class="header">
+    <nav aria-label="Главная страница">
+      <a class="header__logo" href="./index.html" lang="en">Mesto<sup class="header__country">Russia</sup></a>
+    </nav>
+  </header>
+  <main>
+    <section class="profile" aria-label="Профиль">
+      <img class="profile__avatar" src="./images/avatar.jpg" alt="Жак-Ив Кусто в красной шапке">
+      <div class="profile__info">
+        <h1 class="profile__name">Жак-Ив Кусто</h1>
+        <button class="profile__edit" type="button" aria-label="Редактировать профиль" aria-haspopup="dialog"></button>
+        <p class="profile__about">Исследователь океана</p>
+      </div>
+      <button class="profile__add" type="button" aria-label="Добавить место" disabled></button>
+    </section>
+    <section class="gallery" aria-label="Места">
+      <ul class="gallery__list">
+        <li class="card">
+          <img class="card__image" src="./images/braies.avif" alt="Деревянный причал на бирюзовом озере у подножия гор">
+          <div class="card__caption">
+            <h2 class="card__title" title="Озеро Брайес">Озеро Брайес</h2>
+            <button class="card__like" type="button" aria-label="Нравится, Озеро Брайес" aria-pressed="false"></button>
+          </div>
+        </li>
+        <li class="card">
+          <img class="card__image" src="./images/peaks.avif" alt="Скалистые вершины в розовом свете">
+          <div class="card__caption">
+            <h2 class="card__title" title="Доломитовые Альпы">Доломитовые Альпы</h2>
+            <button class="card__like" type="button" aria-label="Нравится, Доломитовые Альпы" aria-pressed="false"></button>
+          </div>
+        </li>
+        <li class="card">
+          <img class="card__image" src="./images/funes.avif" alt="Дома среди зелёных холмов под горным хребтом">
+          <div class="card__caption">
+            <h2 class="card__title" title="Валь-ди-Фунес">Валь-ди-Фунес</h2>
+            <button class="card__like" type="button" aria-label="Нравится, Валь-ди-Фунес" aria-pressed="false"></button>
+          </div>
+        </li>
+        <li class="card">
+          <img class="card__image" src="./images/church.avif" alt="Небольшая церковь на поляне у хвойного леса">
+          <div class="card__caption">
+            <h2 class="card__title" title="Сан-Джованни">Сан-Джованни</h2>
+            <button class="card__like" type="button" aria-label="Нравится, Сан-Джованни" aria-pressed="false"></button>
+          </div>
+        </li>
+        <li class="card">
+          <img class="card__image" src="./images/meadows.avif" alt="Деревянные домики на лугу и освещённые солнцем скалы">
+          <div class="card__caption">
+            <h2 class="card__title" title="Альпе-ди-Сьюзи">Альпе-ди-Сьюзи</h2>
+            <button class="card__like" type="button" aria-label="Нравится, Альпе-ди-Сьюзи" aria-pressed="false"></button>
+          </div>
+        </li>
+        <li class="card">
+          <img class="card__image" src="./images/pass.avif" alt="Тропа на зелёном склоне ведёт к скалистому пику">
+          <div class="card__caption">
+            <h2 class="card__title" title="Пассо-Джау">Пассо-Джау</h2>
+            <button class="card__like" type="button" aria-label="Нравится, Пассо-Джау" aria-pressed="false"></button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="footer">
+    <p class="footer__copyright" lang="en">© 2020 Mesto Russia</p>
+  </footer>
+  <div class="popup" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+    <div class="popup__container">
+      <button class="popup__close" type="button" aria-label="Закрыть"></button>
+      <h2 class="popup__title" id="edit-title">Редактировать профиль</h2>
+      <form class="popup__form" name="profile">
+        <input class="popup__input" type="text" name="username" placeholder="Имя" aria-label="Имя" required>
+        <input class="popup__input" type="text" name="about" placeholder="О себе" aria-label="О себе" required>
+        <button class="popup__save" type="submit">Сохранить</button>
+      </form>
+    </div>
+  </div>
+  <script src="./scripts/index.js"></script>
+</body>
+</html>
